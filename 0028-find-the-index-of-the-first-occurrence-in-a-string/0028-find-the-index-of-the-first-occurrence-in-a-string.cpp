@@ -1,16 +1,47 @@
 class Solution {
 public:
+void find(int n, string & arr, vector<int>& LPS){
+    int len = 0, i = 1;
+    LPS[0] = 0;
+    while(i < n){
+        if(arr[len] == arr[i]){
+            len++;
+            LPS[i] = len;
+            i++;
+        }else{
+            if(len != 0){
+                len = LPS[len-1];
+
+            }else
+            {
+                LPS[i] = 0;
+                i++;
+            }
+        }
+    }
+}
     int strStr(string haystack, string needle) {
         int n = haystack.size();
         int m = needle.size();
-        for(int i = 0;i <= n-m;i++){
-            int j = 0;
-            while( j < m && haystack[i+j] == needle[j]){
-                j++;
+        vector<int> LPS(m);
+        find(m, needle, LPS);
+        int  second = 0, first = 0;
+        while(first < haystack.size() && second < needle.size()){
+            if(haystack[first] == needle[second]){
+                first++, second++;
             }
-            if(j == m)
-            return i;
+            else{
+                if(second == 0)
+                first++;
+                else
+                {
+                    second = LPS[second-1];
+                }
+            }
+            
         }
-        return -1;
+        if(second == m)
+            return first-second;
+ return -1;
     }
 };

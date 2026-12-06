@@ -14,42 +14,41 @@ public:
     TreeNode* deleteNode(TreeNode* root, int key) {
         if(root == NULL)
         return NULL;
-        if(root->val < key){
-            root->right = deleteNode(root->right, key);
-            return root;
-        }
-        else if(root->val > key){
+        if(root->val > key){
             root->left = deleteNode(root->left, key);
             return root;
+        }else if(root->val < key){
+            root->right = deleteNode(root->right, key);
+            return root;
         }else{
-            if(root->left == NULL && root->right == NULL)
-            {
+            if(root->left == NULL && root->right == NULL){
+                
                 delete root;
                 return NULL;
-            }
-            else if(root->left == NULL){
+            }else if(root->left == NULL){
                 TreeNode* temp = root->right;
                 delete root;
                 return temp;
-            }else if(root->right == NULL){
+            }else if(root->right == NULL)
+            {
                 TreeNode* temp = root->left;
                 delete root;
                 return temp;
-
             }else{
                 TreeNode* parent = root;
                 TreeNode* child = root->left;
                 while(child->right){
-                    parent =child;
+                    parent = child;
                     child = child->right;
                 }
-                if(parent != root){
-                    parent->right = child->left;
-                    child->left = root->left;
+                if(parent == root)
+                {
                     child->right = root->right;
                     delete root;
                     return child;
-                }if(parent == root){
+                }if(parent != root){
+                    parent->right = child->left;
+                    child->left = root->left;
                     child->right = root->right;
                     delete root;
                     return child;

@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0413-arithmetic-slices](https://github.com/vishalkumar0003/DSA/tree/master/0413-arithmetic-slices) |
 | [0455-assign-cookies](https://github.com/vishalkumar0003/DSA/tree/master/0455-assign-cookies) |
 | [0503-next-greater-element-ii](https://github.com/vishalkumar0003/DSA/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/vishalkumar0003/DSA/tree/master/0542-01-matrix) |
 | [0594-longest-harmonious-subsequence](https://github.com/vishalkumar0003/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/vishalkumar0003/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0733-flood-fill](https://github.com/vishalkumar0003/DSA/tree/master/0733-flood-fill) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vishalkumar0003/DSA/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/vishalkumar0003/DSA/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0200-number-of-islands](https://github.com/vishalkumar0003/DSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/vishalkumar0003/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/vishalkumar0003/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/vishalkumar0003/DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/vishalkumar0003/DSA/tree/master/0994-rotting-oranges) |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/vishalkumar0003/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0413-arithmetic-slices](https://github.com/vishalkumar0003/DSA/tree/master/0413-arithmetic-slices) |
 | [0509-fibonacci-number](https://github.com/vishalkumar0003/DSA/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/vishalkumar0003/DSA/tree/master/0542-01-matrix) |
 | [1143-longest-common-subsequence](https://github.com/vishalkumar0003/DSA/tree/master/1143-longest-common-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/vishalkumar0003/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 ## Monotonic Stack
@@ -342,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/vishalkumar0003/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/vishalkumar0003/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/vishalkumar0003/DSA/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/vishalkumar0003/DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/vishalkumar0003/DSA/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/vishalkumar0003/DSA/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/vishalkumar0003/DSA/tree/master/0994-rotting-oranges) |

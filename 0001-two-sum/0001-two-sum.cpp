@@ -2,15 +2,15 @@ class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
   map<int,int>mp;
-  int left_ele;
-  for(int i = 0;i < nums.size();i++){
-    left_ele = target - nums[i];
-    if(mp.count(left_ele)){
-        return {mp[left_ele], i};
-
+  int n = nums.size();
+  for(int i =0 ;i < n;i++){
+    int more = target - nums[i];
+    if(mp.find(more) != mp.end()){
+        return {mp[more], i};
+    }else{
+        mp[nums[i]] = i; 
     }
-    mp[nums[i]] = i;
-  }return {};
-
+  }
+return {};
     }
 };

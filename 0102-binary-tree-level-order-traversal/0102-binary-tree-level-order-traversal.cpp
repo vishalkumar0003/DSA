@@ -15,21 +15,22 @@ public:
         vector<vector<int>> ans;
         if(root == NULL)
         return ans;
-        queue<TreeNode*> q;
+        queue<TreeNode* > q;
         q.push(root);
         while(!q.empty()){
             vector<int> ans1;
             int n = q.size();
+
             while(n--){
-                TreeNode* temp = q.front();
+                TreeNode* node = q.front();
                 q.pop();
-                ans1.push_back(temp->val);
-                if(temp->left)
-                q.push(temp->left);
-                if(temp->right)
-                q.push(temp->right);
+                ans1.push_back(node->val);
+                if(node->left)
+                q.push(node->left);
+                if(node->right)
+                q.push(node->right);
             }
-            ans.push_back(ans1);   
+            ans.push_back(ans1);
         }
         return ans;
     }

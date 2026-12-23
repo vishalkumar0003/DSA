@@ -11,18 +11,14 @@ public:
     bool hasCycle(ListNode *head) {
         if(head == NULL || head->next == NULL)
         return 0;
-        
         ListNode* slow = head;
         ListNode* fast = head;
         while(fast && fast->next){
             slow = slow->next;
             fast = fast->next->next;
             if(slow == fast)
-            {
-                return 1;
-            }
-            
+            return true;
         }
-        return 0;
+        return false;
     }
 };

@@ -11,16 +11,29 @@
  */
 class Solution {
 public:
-
     bool hasPathSum(TreeNode* root, int targetSum) {
-        if(root == NULL)
-        return 0;
-        
-        if(root->left == NULL && root->right == NULL)
-        return targetSum == root->val;
-    
-        return hasPathSum(root->left, targetSum- root->val) || hasPathSum(root->right, targetSum - root->val);
-
-
+        if(root == NULL) return false;
+        stack<TreeNode*> st1;
+        stack<int> st2;
+        st1.push(root);
+        st2.push(root->val);
+        while(!st1.empty()){
+            int val = st2.top();
+            TreeNode* node = st1.top();
+            st1.pop();
+            st2.pop();
+            if(node->left == NULL && node->right == NULL){
+                if(targetSum == val)
+                return true;
+            }
+            if(node->left != NULL){
+                st1.push(node->left);
+                st2.push(node->left->val+ val);
+            }if(node->right != NULL){
+                st1.push(node->right);
+                st2.push(node->right->val+ val);
+            }
+        }
+return false;
     }
 };

@@ -13,26 +13,27 @@ public:
     ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {
         ListNode* curr1 = list1;
         ListNode* curr2 = list2;
-        ListNode* dummy = new ListNode(-1);
-        ListNode* temp = dummy;
+        ListNode* dummy = new ListNode(0);
+ListNode* curr = dummy;
         while(curr1 && curr2){
             if(curr1->val <= curr2->val){
-                temp->next = curr1;
+                curr->next = curr1;
                 curr1 = curr1->next;
-                temp = temp->next;
-            }else if(curr1->val >= curr2->val){
-                temp->next = curr2;
+                curr = curr->next;
+            }
+            else{
+                curr->next = curr2;
+                curr = curr->next;
                 curr2 = curr2->next;
-                temp = temp->next;
+
             }
         }
-       if(curr2){
-        temp->next = curr2;
-
-       }
-       if(curr1)
-       temp->next = curr1;
-       return dummy->next;
+        if(curr1){
+            curr->next = curr1;
+        
+        }
+        if(curr2)
+        curr->next = curr2;
+        return dummy->next;
     }
-
 };
